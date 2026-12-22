@@ -1,0 +1,9 @@
+# Eclipse workspace metadata, if the workspace is in the repository
+.metadata/
+
+# Logs, backups and operating system files
+*.log
+*.bak
+*~
+.DS_Store
+Thumbs.db
